@@ -1,0 +1,422 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Manzana Roja",
+      "categoria": "Fruta",
+      "stock": 45,
+      "precio": 12,
+      "fechaCaducidad": "2026-02-20"
+    },
+    {
+      "id": 2,
+      "nombre": "Plátano",
+      "categoria": "Fruta",
+      "stock": 55,
+      "precio": 8,
+      "fechaCaducidad": "2026-02-15"
+    },
+    {
+      "id": 3,
+      "nombre": "Pera",
+      "categoria": "Fruta",
+      "stock": 30,
+      "precio": 15,
+      "fechaCaducidad": "2026-02-18"
+    },
+    {
+      "id": 4,
+      "nombre": "Naranja",
+      "categoria": "Fruta",
+      "stock": 70,
+      "precio": 10,
+      "fechaCaducidad": "2026-02-22"
+    },
+    {
+      "id": 5,
+      "nombre": "Fresa",
+      "categoria": "Fruta",
+      "stock": 40,
+      "precio": 20,
+      "fechaCaducidad": "2026-02-12"
+    },
+    {
+      "id": 6,
+      "nombre": "Lechuga",
+      "categoria": "Verdura",
+      "stock": 25,
+      "precio": 12,
+      "fechaCaducidad": "2026-02-08"
+    },
+    {
+      "id": 7,
+      "nombre": "Pepino",
+      "categoria": "Verdura",
+      "stock": 20,
+      "precio": 9,
+      "fechaCaducidad": "2026-02-10"
+    },
+    {
+      "id": 8,
+      "nombre": "Zanahoria",
+      "categoria": "Verdura",
+      "stock": 45,
+      "precio": 11,
+      "fechaCaducidad": "2026-02-14"
+    },
+    {
+      "id": 9,
+      "nombre": "Tomate",
+      "categoria": "Verdura",
+      "stock": 55,
+      "precio": 13,
+      "fechaCaducidad": "2026-02-16"
+    },
+    {
+      "id": 10,
+      "nombre": "Leche 1L",
+      "categoria": "Lácteos",
+      "stock": 40,
+      "precio": 20,
+      "fechaCaducidad": "2026-02-28"
+    },
+    {
+      "id": 11,
+      "nombre": "Queso Fresco",
+      "categoria": "Lácteos",
+      "stock": 30,
+      "precio": 35,
+      "fechaCaducidad": "2026-02-25"
+    },
+    {
+      "id": 12,
+      "nombre": "Yogur Natural",
+      "categoria": "Lácteos",
+      "stock": 50,
+      "precio": 18,
+      "fechaCaducidad": "2026-02-23"
+    },
+    {
+      "id": 13,
+      "nombre": "Pan Integral",
+      "categoria": "Panadería",
+      "stock": 60,
+      "precio": 15,
+      "fechaCaducidad": "2026-02-05"
+    },
+    {
+      "id": 14,
+      "nombre": "Pan Blanco",
+      "categoria": "Panadería",
+      "stock": 50,
+      "precio": 12,
+      "fechaCaducidad": "2026-02-05"
+    },
+    {
+      "id": 15,
+      "nombre": "Mantequilla",
+      "categoria": "Lácteos",
+      "stock": 25,
+      "precio": 30,
+      "fechaCaducidad": "2026-01-29"
+    }
+  ],
+  "entradas": [
+    {
+      "id": 1,
+      "idProducto": 1,
+      "cantidad": 20,
+      "fecha": "2026-01-20T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "idProducto": 2,
+      "cantidad": 30,
+      "fecha": "2026-01-20T08:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "idProducto": 3,
+      "cantidad": 15,
+      "fecha": "2026-01-20T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "idProducto": 4,
+      "cantidad": 25,
+      "fecha": "2026-01-20T09:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "idProducto": 5,
+      "cantidad": 10,
+      "fecha": "2026-01-20T10:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "idProducto": 6,
+      "cantidad": 20,
+      "fecha": "2026-01-21T08:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "idProducto": 7,
+      "cantidad": 15,
+      "fecha": "2026-01-21T08:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "idProducto": 8,
+      "cantidad": 25,
+      "fecha": "2026-01-21T09:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "idProducto": 9,
+      "cantidad": 20,
+      "fecha": "2026-01-21T09:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "idProducto": 10,
+      "cantidad": 15,
+      "fecha": "2026-01-22T08:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "idProducto": 11,
+      "cantidad": 10,
+      "fecha": "2026-01-22T08:30:00.000Z"
+    },
+    {
+      "id": 12,
+      "idProducto": 12,
+      "cantidad": 20,
+      "fecha": "2026-01-22T09:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "idProducto": 13,
+      "cantidad": 25,
+      "fecha": "2026-01-22T09:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "idProducto": 14,
+      "cantidad": 20,
+      "fecha": "2026-01-22T10:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "idProducto": 15,
+      "cantidad": 10,
+      "fecha": "2026-02-03T01:07:40.784Z"
+    },
+    {
+      "idProducto": 1,
+      "cantidad": 2,
+      "fecha": "2026-02-03T01:07:33.784Z",
+      "id": 16
+    },
+    {
+      "idProducto": 2,
+      "cantidad": 5,
+      "fecha": "2026-02-03T01:08:15.058Z",
+      "id": 17
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 4,
+      "fecha": "2026-02-03T01:10:32.393Z",
+      "id": 18
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 1,
+      "fecha": "2026-02-03T01:11:04.905Z",
+      "id": 19
+    },
+    {
+      "idProducto": 5,
+      "cantidad": 5,
+      "fecha": "2026-02-03T02:48:33.347Z",
+      "id": 20
+    },
+    {
+      "idProducto": 11,
+      "cantidad": 5,
+      "fecha": "2026-02-03T02:51:03.849Z",
+      "id": 21
+    }
+  ],
+  "salidas": [
+    {
+      "id": 1,
+      "idProducto": 1,
+      "cantidad": 15,
+      "fecha": "2026-01-25T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "idProducto": 2,
+      "cantidad": 20,
+      "fecha": "2026-01-25T10:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "idProducto": 3,
+      "cantidad": 10,
+      "fecha": "2026-01-25T11:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "idProducto": 4,
+      "cantidad": 20,
+      "fecha": "2026-01-25T11:30:00.000Z"
+    },
+    {
+      "id": 5,
+      "idProducto": 5,
+      "cantidad": 8,
+      "fecha": "2026-01-25T12:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "idProducto": 6,
+      "cantidad": 10,
+      "fecha": "2026-01-26T09:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "idProducto": 7,
+      "cantidad": 12,
+      "fecha": "2026-01-26T09:30:00.000Z"
+    },
+    {
+      "id": 8,
+      "idProducto": 8,
+      "cantidad": 15,
+      "fecha": "2026-01-26T10:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "idProducto": 9,
+      "cantidad": 18,
+      "fecha": "2026-01-26T10:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "idProducto": 10,
+      "cantidad": 10,
+      "fecha": "2026-01-27T08:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "idProducto": 11,
+      "cantidad": 5,
+      "fecha": "2026-01-27T08:30:00.000Z"
+    },
+    {
+      "id": 12,
+      "idProducto": 12,
+      "cantidad": 15,
+      "fecha": "2026-01-27T09:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "idProducto": 13,
+      "cantidad": 20,
+      "fecha": "2026-01-27T09:30:00.000Z"
+    },
+    {
+      "id": 14,
+      "idProducto": 14,
+      "cantidad": 15,
+      "fecha": "2026-01-27T10:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "idProducto": 15,
+      "cantidad": 8,
+      "fecha": "2026-01-28T08:00:00.000Z"
+    },
+    {
+      "idProducto": 6,
+      "cantidad": 5,
+      "fecha": "2026-02-03T01:07:40.250Z",
+      "id": 16
+    },
+    {
+      "idProducto": 7,
+      "cantidad": 3,
+      "fecha": "2026-02-03T01:08:45.496Z",
+      "id": 17
+    },
+    {
+      "idProducto": 2,
+      "cantidad": 2,
+      "fecha": "2026-02-03T01:09:14.271Z",
+      "id": 18
+    },
+    {
+      "idProducto": 7,
+      "cantidad": 2,
+      "fecha": "2026-02-03T01:09:22.647Z",
+      "id": 19
+    },
+    {
+      "idProducto": 1,
+      "cantidad": 2,
+      "fecha": "2026-02-03T01:10:12.856Z",
+      "id": 20
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 4,
+      "fecha": "2026-02-03T01:11:26.118Z",
+      "id": 21
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 1,
+      "fecha": "2026-02-03T01:11:58.538Z",
+      "id": 22
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 5,
+      "fecha": "2026-02-03T01:12:03.844Z",
+      "id": 23
+    },
+    {
+      "idProducto": 2,
+      "cantidad": 3,
+      "fecha": "2026-02-03T01:15:41.015Z",
+      "id": 24
+    },
+    {
+      "idProducto": 1,
+      "cantidad": 5,
+      "fecha": "2026-02-03T01:19:12.434Z",
+      "id": 25
+    },
+    {
+      "idProducto": 3,
+      "cantidad": 5,
+      "fecha": "2026-02-03T01:31:05.184Z",
+      "id": 26
+    },
+    {
+      "idProducto": 2,
+      "cantidad": 5,
+      "fecha": "2026-02-03T02:38:32.168Z",
+      "id": 27
+    },
+    {
+      "idProducto": 11,
+      "cantidad": 5,
+      "fecha": "2026-02-03T02:51:15.528Z",
+      "id": 28
+    }
+  ]
+}
